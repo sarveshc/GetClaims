@@ -3,7 +3,6 @@
 import { useEffect, useState } from "react";
 import MainMenu from "../../header/MainMenu";
 import Link from "next/link";
-import Image from "next/image";
 
 const Header = () => {
   const [navbar, setNavbar] = useState(false);
@@ -32,13 +31,15 @@ const Header = () => {
       <div className="inner-content position-relative">
         <div className="d-flex 88 align-items-center justify-content-between">
           <div className="logo order-lg-0">
-            <Link href="/" className="d-block">
-              <Image
-                src="/images/logo/logo_01.png"
-                alt="logo"
-                width={200}
-                height={94}
-              />
+            <Link href="/" style={{ textDecoration: "none", display: "flex", alignItems: "center", gap: "9px" }}>
+              <svg width="34" height="40" viewBox="0 0 34 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2 20 Q2 2 17 2 Q32 2 32 20Z" fill="#1D4A47"/>
+                <path d="M10 20 Q10 6 17 2 Q24 6 24 20Z" fill="rgba(255,255,255,0.14)"/>
+                <path d="M17 20 L17 33 Q17 39 12 39" stroke="#1D3A38" strokeWidth="1.8" fill="none" strokeLinecap="round"/>
+              </svg>
+              <span style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "19px", fontWeight: "700", color: "#1D3A38", lineHeight: 1, whiteSpace: "nowrap" }}>
+                get<span style={{ color: "#1D7070" }}>claims</span>.in
+              </span>
             </Link>
           </div>
           <div className="right-widget ms-auto d-flex align-items-center order-lg-3">

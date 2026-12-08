@@ -179,8 +179,9 @@ const AgencyModern = () => {
               {
                 icon: (
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" width="26" height="26">
-                    <line x1="12" y1="1" x2="12" y2="23"/>
-                    <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                    <line x1="2" y1="22" x2="22" y2="22"/>
+                    <polyline points="2 14 8 10 14 14 22 6"/>
+                    <polyline points="18 6 22 6 22 10"/>
                   </svg>
                 ),
                 num: "₹3 Cr+",
@@ -248,22 +249,22 @@ const AgencyModern = () => {
         </div>
       </section>
 
-      {/* ── ₹499 Case Plan promo ────────────────────────────────── */}
+      {/* ── Annual subscription promo ────────────────────────────── */}
       <section style={{ background: A.navy, padding: "64px 0" }}>
         <div className="container">
           <div className="row align-items-center gy-4">
             <div className="col-lg-8">
               <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", color: A.amber, marginBottom: "10px" }}>
-                Flat-fee option
+                Annual subscription
               </p>
               <h2 style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(22px, 3vw, 34px)", fontWeight: 700, color: "#fff", marginBottom: "12px" }}>
-                Fight Your Insurer for <span style={{ color: A.amber }}>₹499</span>
+                Year-Round Claim Protection for <span style={{ color: A.amber }}>₹999</span>
               </h2>
               <p style={{ fontSize: "15px", color: "rgba(255,255,255,.65)", lineHeight: "1.7", marginBottom: "0", maxWidth: "520px" }}>
-                Pay a one-time flat fee of ₹499 and our experts take on your insurance dispute — drafting complaints, filing with IRDAI, and following up till resolution.
+                Subscribe annually and get expert coverage for all your insurance disputes — complaint drafting, IRDAI & Ombudsman filing, and dedicated follow-up throughout the year.
               </p>
               <div style={{ display: "flex", flexWrap: "wrap", gap: "16px", marginTop: "20px" }}>
-                {["Complaint drafting included", "IRDAI & Ombudsman filing", "Priority 24-hr response", "No hidden charges"].map((item, i) => (
+                {["Complaint drafting included", "IRDAI & Ombudsman filing", "Dedicated case manager", "No hidden charges"].map((item, i) => (
                   <div key={i} style={{ display: "flex", alignItems: "center", gap: "7px", fontSize: "13px", color: "rgba(255,255,255,.75)" }}>
                     <span style={{ width: "18px", height: "18px", borderRadius: "50%", background: A.amber, color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "10px", fontWeight: 700, flexShrink: 0 }}>✓</span>
                     {item}
@@ -273,10 +274,10 @@ const AgencyModern = () => {
             </div>
             <div className="col-lg-4 text-lg-end text-start">
               <Link href="/subscribe" style={{ background: A.amber, color: "#fff", padding: "15px 36px", borderRadius: "12px", fontSize: "16px", fontWeight: 600, textDecoration: "none", display: "inline-block" }}>
-                Get Started — ₹499
+                Subscribe Now — ₹999/yr
               </Link>
               <p style={{ fontSize: "12px", color: "rgba(255,255,255,.45)", marginTop: "10px", marginBottom: 0 }}>
-                1 case · no annual commitment
+                Annual plan · renews every 12 months
               </p>
             </div>
           </div>

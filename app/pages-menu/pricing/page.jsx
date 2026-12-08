@@ -186,17 +186,17 @@ const PricingPage = () => {
                     Flat-fee option
                   </p>
                   <h2 style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(22px, 3vw, 32px)", fontWeight: 700, color: "#fff", marginBottom: "10px" }}>
-                    Fight Your Insurer for ₹499
+                    Year-Round Claim Protection for ₹999
                   </h2>
                   <p style={{ fontSize: "15px", color: "rgba(255,255,255,.65)", lineHeight: "1.6", margin: 0, maxWidth: "480px" }}>
-                    One case, one flat fee — complaint drafting, IRDAI filing, and follow-up till resolution. No annual commitment.
+                    Annual subscription — complaint drafting, IRDAI & Ombudsman filing, and dedicated follow-up for all your disputes throughout the year.
                   </p>
                 </div>
                 <Link
                   href="/subscribe"
                   style={{ background: "#1D4A47", color: "#fff", padding: "15px 36px", borderRadius: "12px", fontSize: "16px", fontWeight: 600, textDecoration: "none", display: "inline-block", whiteSpace: "nowrap" }}
                 >
-                  Get Started — ₹499
+                  Subscribe Now — ₹999/yr
                 </Link>
               </div>
             </div>
@@ -424,6 +424,9 @@ const PricingPage = () => {
                   </h4>
                   <p style={{ fontSize: "14px", color: "#4A6060", lineHeight: "1.7", margin: 0 }}>
                     You only pay a pre-agreed success fee if your claim is settled successfully. Lose the case, and there's nothing to pay.
+                  </p>
+                  <p style={{ fontSize: "13px", fontWeight: 600, color: "#1D4A47", marginTop: "10px", marginBottom: 0 }}>
+                    Success fee not exceeding 10% of claim amount.
                   </p>
                 </div>
               </div>

@@ -3,13 +3,13 @@ import Footer from "@/components/home-page/home-10/Footer";
 import SubscribeButton from "@/components/subscription/SubscribeButton";
 
 export const metadata = {
-  title: "Subscribe — Fight Your Insurer for ₹499 | GetClaims",
+  title: "Subscribe — Annual Claim Protection for ₹999 | GetClaims",
   description:
-    "Pay a one-time flat fee of ₹499 and our experts handle your insurance dispute end-to-end — complaint drafting, IRDAI filing, and follow-up till resolution.",
+    "Subscribe annually for ₹999 and get year-round expert coverage for your insurance disputes — complaint drafting, IRDAI filing, and dedicated follow-up.",
   alternates: { canonical: "/subscribe" },
   openGraph: {
-    title: "Fight Your Insurer for ₹499 | GetClaims",
-    description: "One case, one flat fee. Our experts draft, file, and follow up on your insurance dispute.",
+    title: "Annual Claim Protection for ₹999 | GetClaims",
+    description: "Subscribe annually and get expert coverage for all your insurance disputes — complaint drafting, IRDAI filing, and follow-up throughout the year.",
     url: "https://getclaims.in/subscribe",
     siteName: "GetClaims",
     type: "website",
@@ -26,10 +26,9 @@ const A = {
 };
 
 const benefits = [
-  "1 insurance case handled end-to-end",
+  "Insurance disputes handled end-to-end",
   "Complaint drafting on your behalf",
   "IRDAI Grievance Cell & Ombudsman filing",
-  "Priority review — response within 24 hours",
   "Dedicated case manager assigned",
   "No hidden charges at any stage",
 ];
@@ -42,14 +41,14 @@ const SubscribePage = () => (
     <div style={{ background: A.bg, borderBottom: `1px solid ${A.border}`, padding: "148px 0 60px", textAlign: "center" }}>
       <div className="container">
         <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", color: A.amber, marginBottom: "12px" }}>
-          Flat-fee option
+          Annual subscription
         </p>
         <h1 style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(28px, 4vw, 48px)", fontWeight: 700, color: A.navy, marginBottom: "16px" }}>
-          Fight Your Insurer for{" "}
-          <span style={{ color: A.amber }}>₹499</span>
+          Year-Round Claim Protection for{" "}
+          <span style={{ color: A.amber }}>₹999</span>
         </h1>
         <p style={{ fontSize: "17px", color: A.muted, maxWidth: "520px", margin: "0 auto" }}>
-          One case, one flat fee. Our experts draft your complaint, file with IRDAI, and follow up until resolution.
+          Subscribe annually and get expert coverage for all your insurance disputes — complaint drafting, IRDAI filing, and dedicated follow-up throughout the year.
         </p>
       </div>
     </div>
@@ -64,7 +63,7 @@ const SubscribePage = () => (
               {/* Left — benefits */}
               <div className="col-lg-6">
                 <p style={{ fontSize: "14px", fontWeight: 700, color: A.navy, marginBottom: "20px" }}>
-                  What's included with your ₹499 case plan:
+                  What&apos;s included with your annual plan:
                 </p>
                 <ul style={{ listStyle: "none", margin: 0, padding: 0 }}>
                   {benefits.map((item, i) => (
@@ -77,7 +76,7 @@ const SubscribePage = () => (
 
                 <div style={{ background: "#EEF9F9", border: `1px solid #B8DFDF`, borderRadius: "12px", padding: "20px 24px", marginTop: "32px" }}>
                   <p style={{ fontSize: "13px", color: A.muted, lineHeight: "1.7", margin: 0 }}>
-                    <strong style={{ color: A.navy }}>How it works:</strong> After payment, our team contacts you within 24 hours, reviews your documents, and begins drafting. No consultation fee, no percentage cut — just a flat ₹499.
+                    <strong style={{ color: A.navy }}>How it works:</strong> After subscribing, our team contacts you within 48 hours, reviews your policy documents, and assigns a dedicated case manager. Your subscription covers dispute support for all your active policies for 12 months.
                   </p>
                 </div>
               </div>
@@ -87,12 +86,12 @@ const SubscribePage = () => (
                 <div style={{ background: "#fff", border: "2px solid #B8DFDF", borderRadius: "20px", padding: "36px 32px", boxShadow: "0 8px 32px rgba(29,58,56,0.1)" }}>
                   <div style={{ textAlign: "center", marginBottom: "28px" }}>
                     <div style={{ display: "inline-block", background: "#E0F2F2", color: "#1A5F5F", fontSize: "12px", fontWeight: 700, letterSpacing: ".08em", textTransform: "uppercase", padding: "5px 14px", borderRadius: "20px", marginBottom: "16px" }}>
-                      One-time payment
+                      Annual subscription
                     </div>
                     <div style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "52px", fontWeight: 800, color: A.navy, lineHeight: 1 }}>
-                      &#8377;499
+                      &#8377;999
                     </div>
-                    <div style={{ fontSize: "14px", color: A.muted, marginTop: "6px" }}>per case · no annual commitment</div>
+                    <div style={{ fontSize: "14px", color: A.muted, marginTop: "6px" }}>per year · renews annually</div>
                   </div>
                   <SubscribeButton />
                 </div>

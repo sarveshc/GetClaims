@@ -66,7 +66,7 @@ const SubscriptionSuccess = ({ searchParams }) => {
                 <div style={{ marginTop: "20px", paddingTop: "20px", borderTop: "1px solid rgba(255,255,255,0.15)" }}>
                   <div style={{ display: "flex", gap: "24px", flexWrap: "wrap" }}>
                     {[
-                      { label: "Plan", value: "1 Case — ₹499" },
+                      { label: "Plan", value: "Annual Plan — ₹999" },
                       { label: "Consultation Fee", value: "₹0 (Included)" },
                     ].map((item) => (
                       <div key={item.label}>

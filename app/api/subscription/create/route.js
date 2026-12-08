@@ -3,7 +3,7 @@ export const dynamic = "force-dynamic";
 import { NextResponse } from "next/server";
 import Razorpay from "razorpay";
 
-const AMOUNT_PAISE = 49900; // ₹499
+const AMOUNT_PAISE = 99900; // ₹999
 
 export async function POST(request) {
   if (!process.env.RAZORPAY_KEY_ID || !process.env.RAZORPAY_KEY_SECRET) {
