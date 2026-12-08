@@ -116,13 +116,13 @@ const PricingPage = () => {
       <Header />
 
       {/* ── Banner ───────────────────────────────────────────────────── */}
-      <div style={{ background: "#FFFBF3", borderBottom: "1px solid #EDE7D9", padding: "148px 0 60px", textAlign: "center" }}>
+      <div style={{ background: "#F5FAFA", borderBottom: "1px solid #D6ECEC", padding: "148px 0 60px", textAlign: "center" }}>
         <div className="container">
-          <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", color: "#E8920A", marginBottom: "12px" }}>Our pricing model</p>
-          <h1 style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(28px, 4vw, 48px)", fontWeight: 700, color: "#1C354F", marginBottom: "16px" }}>
+          <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", color: "#1D4A47", marginBottom: "12px" }}>Our pricing model</p>
+          <h1 style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(28px, 4vw, 48px)", fontWeight: 700, color: "#1D3A38", marginBottom: "16px" }}>
             Simple, Transparent Pricing
           </h1>
-          <p style={{ fontSize: "17px", color: "#5C7089", maxWidth: "520px", margin: "0 auto" }}>
+          <p style={{ fontSize: "17px", color: "#4A6060", maxWidth: "520px", margin: "0 auto" }}>
             Zero upfront fees. You only pay when your claim is successfully resolved.
           </p>
         </div>
@@ -135,7 +135,7 @@ const PricingPage = () => {
             <div className="col-xl-8 col-lg-10 text-center">
               <div
                 style={{
-                  background: "#1C354F",
+                  background: "#1D3A38",
                   borderRadius: "20px",
                   padding: "48px 40px",
                   color: "#fff",
@@ -144,7 +144,7 @@ const PricingPage = () => {
                 <div
                   style={{
                     display: "inline-block",
-                    background: "#E8920A",
+                    background: "#1D4A47",
                     color: "#fff",
                     fontSize: "13px",
                     fontWeight: 700,
@@ -167,7 +167,7 @@ const PricingPage = () => {
                   }}
                 >
                   No Win,{" "}
-                  <span style={{ color: "#E8920A" }}>No Fee</span>
+                  <span style={{ color: "#1D4A47" }}>No Fee</span>
                 </h2>
               </div>
             </div>
@@ -176,13 +176,13 @@ const PricingPage = () => {
       </div>
 
       {/* ── Flat-Fee Option CTA ────────────────────────────────────────── */}
-      <div className="pt-80 pb-80 lg-pt-60 lg-pb-60" style={{ background: "#FFFBF3" }}>
+      <div className="pt-80 pb-80 lg-pt-60 lg-pb-60" style={{ background: "#F5FAFA" }}>
         <div className="container">
           <div className="row justify-content-center">
             <div className="col-lg-10">
-              <div style={{ background: "#1C354F", borderRadius: "20px", padding: "48px 40px", display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "24px" }}>
+              <div style={{ background: "#1D3A38", borderRadius: "20px", padding: "48px 40px", display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "24px" }}>
                 <div>
-                  <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", color: "#E8920A", marginBottom: "10px" }}>
+                  <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", color: "#1D4A47", marginBottom: "10px" }}>
                     Flat-fee option
                   </p>
                   <h2 style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(22px, 3vw, 32px)", fontWeight: 700, color: "#fff", marginBottom: "10px" }}>
@@ -194,7 +194,7 @@ const PricingPage = () => {
                 </div>
                 <Link
                   href="/subscribe"
-                  style={{ background: "#E8920A", color: "#fff", padding: "15px 36px", borderRadius: "12px", fontSize: "16px", fontWeight: 600, textDecoration: "none", display: "inline-block", whiteSpace: "nowrap" }}
+                  style={{ background: "#1D4A47", color: "#fff", padding: "15px 36px", borderRadius: "12px", fontSize: "16px", fontWeight: 600, textDecoration: "none", display: "inline-block", whiteSpace: "nowrap" }}
                 >
                   Get Started — ₹499
                 </Link>
@@ -212,7 +212,7 @@ const PricingPage = () => {
               style={{
                 fontSize: "12px",
                 fontWeight: 700,
-                color: "#E8920A",
+                color: "#1D4A47",
                 textTransform: "uppercase",
                 letterSpacing: "2px",
                 marginBottom: "12px",
@@ -221,7 +221,7 @@ const PricingPage = () => {
               How We Charge
             </div>
             <h2
-              style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(22px, 4vw, 36px)", fontWeight: 700, color: "#1C354F" }}
+              style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(22px, 4vw, 36px)", fontWeight: 700, color: "#1D3A38" }}
             >
               Three Simple Stages
             </h2>
@@ -233,19 +233,19 @@ const PricingPage = () => {
                 <div
                   style={{
                     background: "#fff",
-                    border: "1px solid #EDE7D9",
+                    border: "1px solid #D6ECEC",
                     borderRadius: "16px",
                     padding: "36px 28px",
                     height: "100%",
                     position: "relative",
-                    boxShadow: "0 4px 20px rgba(28,53,79,0.06)",
+                    boxShadow: "0 4px 20px rgba(29,58,56,0.06)",
                   }}
                 >
                   <div
                     style={{
                       fontSize: "48px",
                       fontWeight: 800,
-                      color: "#EDE7D9",
+                      color: "#D6ECEC",
                       lineHeight: 1,
                       marginBottom: "16px",
                     }}
@@ -256,7 +256,7 @@ const PricingPage = () => {
                     style={{
                       fontSize: "18px",
                       fontWeight: 700,
-                      color: "#1C354F",
+                      color: "#1D3A38",
                       marginBottom: "12px",
                     }}
                   >
@@ -265,7 +265,7 @@ const PricingPage = () => {
                   <p
                     style={{
                       fontSize: "14px",
-                      color: "#5C7089",
+                      color: "#4A6060",
                       lineHeight: "1.7",
                       marginBottom: "20px",
                     }}
@@ -275,8 +275,8 @@ const PricingPage = () => {
                   <div
                     style={{
                       display: "inline-block",
-                      background: step.color === "#059669" ? "#DCFCE7" : "#FEF3D0",
-                      color: step.color === "#059669" ? "#15803D" : "#E8920A",
+                      background: step.color === "#059669" ? "#DCFCE7" : "#E0F2F2",
+                      color: step.color === "#059669" ? "#15803D" : "#1D4A47",
                       fontSize: "13px",
                       fontWeight: 700,
                       padding: "6px 16px",
@@ -295,7 +295,7 @@ const PricingPage = () => {
       {/* ── What's Included ────────────────────────────────────────── */}
       <div
         className="pt-80 pb-80 lg-pt-60 lg-pb-60"
-        style={{ background: "#FFFBF3" }}
+        style={{ background: "#F5FAFA" }}
       >
         <div className="container">
           <div className="row align-items-center gx-5 gy-5">
@@ -304,7 +304,7 @@ const PricingPage = () => {
                 style={{
                   fontSize: "12px",
                   fontWeight: 700,
-                  color: "#E8920A",
+                  color: "#1D4A47",
                   textTransform: "uppercase",
                   letterSpacing: "2px",
                   marginBottom: "12px",
@@ -313,19 +313,19 @@ const PricingPage = () => {
                 Everything Included
               </div>
               <h2
-                style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(22px, 3.5vw, 34px)", fontWeight: 700, color: "#1C354F", marginBottom: "20px" }}
+                style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(22px, 3.5vw, 34px)", fontWeight: 700, color: "#1D3A38", marginBottom: "20px" }}
               >
                 All services covered under our{" "}
-                <span style={{ color: "#E8920A" }}>No Win, No Fee</span> model
+                <span style={{ color: "#1D4A47" }}>No Win, No Fee</span> model
               </h2>
-              <p style={{ color: "#5C7089", fontSize: "15px", lineHeight: "1.7" }}>
+              <p style={{ color: "#4A6060", fontSize: "15px", lineHeight: "1.7" }}>
                 From the first consultation to the final settlement, every step
                 is handled by our team. You focus on
                 recovery — we focus on your claim.
               </p>
               <Link
                 href="/contact"
-                style={{ background: "#E8920A", color: "#fff", padding: "13px 28px", borderRadius: "12px", fontSize: "15px", fontWeight: 600, textDecoration: "none", display: "inline-block", marginTop: "28px" }}
+                style={{ background: "#1D4A47", color: "#fff", padding: "13px 28px", borderRadius: "12px", fontSize: "15px", fontWeight: 600, textDecoration: "none", display: "inline-block", marginTop: "28px" }}
               >
                 Start Your Free Consultation
               </Link>
@@ -337,8 +337,8 @@ const PricingPage = () => {
                   background: "#fff",
                   borderRadius: "16px",
                   padding: "36px 32px",
-                  boxShadow: "0 4px 24px rgba(28,53,79,0.08)",
-                  border: "1px solid #EDE7D9",
+                  boxShadow: "0 4px 24px rgba(29,58,56,0.08)",
+                  border: "1px solid #D6ECEC",
                 }}
               >
                 <ul style={{ listStyle: "none", margin: 0, padding: 0 }}>
@@ -350,9 +350,9 @@ const PricingPage = () => {
                         alignItems: "flex-start",
                         gap: "12px",
                         padding: "10px 0",
-                        borderBottom: i < included.length - 1 ? "1px solid #EDE7D9" : "none",
+                        borderBottom: i < included.length - 1 ? "1px solid #D6ECEC" : "none",
                         fontSize: "14px",
-                        color: "#1C354F",
+                        color: "#1D3A38",
                       }}
                     >
                       <span
@@ -390,8 +390,8 @@ const PricingPage = () => {
             <div className="col-xl-9 col-lg-11">
               <div
                 style={{
-                  background: "#FEF9EE",
-                  border: "1px solid #FDDFA0",
+                  background: "#EEF9F9",
+                  border: "1px solid #B8DFDF",
                   borderRadius: "16px",
                   padding: "40px 36px",
                   display: "flex",
@@ -404,7 +404,7 @@ const PricingPage = () => {
                   style={{
                     width: "52px",
                     height: "52px",
-                    background: "#E8920A",
+                    background: "#1D4A47",
                     borderRadius: "50%",
                     display: "flex",
                     alignItems: "center",
@@ -419,10 +419,10 @@ const PricingPage = () => {
                   </svg>
                 </div>
                 <div style={{ flex: 1, minWidth: "240px" }}>
-                  <h4 style={{ fontSize: "18px", fontWeight: 700, color: "#1C354F", marginBottom: "10px" }}>
+                  <h4 style={{ fontSize: "18px", fontWeight: 700, color: "#1D3A38", marginBottom: "10px" }}>
                     About the Success Fee
                   </h4>
-                  <p style={{ fontSize: "14px", color: "#5C7089", lineHeight: "1.7", margin: 0 }}>
+                  <p style={{ fontSize: "14px", color: "#4A6060", lineHeight: "1.7", margin: 0 }}>
                     You only pay a pre-agreed success fee if your claim is settled successfully. Lose the case, and there's nothing to pay.
                   </p>
                 </div>
@@ -435,7 +435,7 @@ const PricingPage = () => {
       {/* ── FAQ ─────────────────────────────────────────────────────── */}
       <div
         className="pt-80 pb-80 lg-pt-60 lg-pb-60"
-        style={{ background: "#FFFBF3" }}
+        style={{ background: "#F5FAFA" }}
       >
         <div className="container">
           <div className="text-center mb-60 lg-mb-40">
@@ -443,7 +443,7 @@ const PricingPage = () => {
               style={{
                 fontSize: "12px",
                 fontWeight: 700,
-                color: "#E8920A",
+                color: "#1D4A47",
                 textTransform: "uppercase",
                 letterSpacing: "2px",
                 marginBottom: "12px",
@@ -452,7 +452,7 @@ const PricingPage = () => {
               Got Questions?
             </div>
             <h2
-              style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(22px, 4vw, 36px)", fontWeight: 700, color: "#1C354F" }}
+              style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(22px, 4vw, 36px)", fontWeight: 700, color: "#1D3A38" }}
             >
               Frequently Asked Questions
             </h2>
@@ -465,18 +465,18 @@ const PricingPage = () => {
                   key={i}
                   style={{
                     background: "#fff",
-                    border: "1px solid #EDE7D9",
+                    border: "1px solid #D6ECEC",
                     borderRadius: "12px",
                     padding: "24px 28px",
                     marginBottom: "16px",
-                    boxShadow: "0 2px 12px rgba(28,53,79,0.05)",
+                    boxShadow: "0 2px 12px rgba(29,58,56,0.05)",
                   }}
                 >
                   <h5
                     style={{
                       fontSize: "15px",
                       fontWeight: 700,
-                      color: "#1C354F",
+                      color: "#1D3A38",
                       marginBottom: "10px",
                       display: "flex",
                       alignItems: "flex-start",
@@ -485,7 +485,7 @@ const PricingPage = () => {
                   >
                     <span
                       style={{
-                        color: "#E8920A",
+                        color: "#1D4A47",
                         fontWeight: 800,
                         flexShrink: 0,
                         fontSize: "16px",
@@ -498,7 +498,7 @@ const PricingPage = () => {
                   <p
                     style={{
                       fontSize: "14px",
-                      color: "#5C7089",
+                      color: "#4A6060",
                       lineHeight: "1.7",
                       margin: "0 0 0 26px",
                     }}

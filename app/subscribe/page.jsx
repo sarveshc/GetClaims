@@ -18,11 +18,11 @@ export const metadata = {
 };
 
 const A = {
-  bg: "#FFFBF3",
-  amber: "#E8920A",
-  navy: "#1C354F",
-  muted: "#5C7089",
-  border: "#EDE7D9",
+  bg: "#F5FAFA",
+  amber: "#1D4A47",
+  navy: "#1D3A38",
+  muted: "#4A6060",
+  border: "#D6ECEC",
 };
 
 const benefits = [
@@ -75,7 +75,7 @@ const SubscribePage = () => (
                   ))}
                 </ul>
 
-                <div style={{ background: "#FEF9EE", border: `1px solid #FDDFA0`, borderRadius: "12px", padding: "20px 24px", marginTop: "32px" }}>
+                <div style={{ background: "#EEF9F9", border: `1px solid #B8DFDF`, borderRadius: "12px", padding: "20px 24px", marginTop: "32px" }}>
                   <p style={{ fontSize: "13px", color: A.muted, lineHeight: "1.7", margin: 0 }}>
                     <strong style={{ color: A.navy }}>How it works:</strong> After payment, our team contacts you within 24 hours, reviews your documents, and begins drafting. No consultation fee, no percentage cut — just a flat ₹499.
                   </p>
@@ -84,9 +84,9 @@ const SubscribePage = () => (
 
               {/* Right — subscribe card */}
               <div className="col-lg-6">
-                <div style={{ background: "#fff", border: "2px solid #FDDFA0", borderRadius: "20px", padding: "36px 32px", boxShadow: "0 8px 32px rgba(28,53,79,0.1)" }}>
+                <div style={{ background: "#fff", border: "2px solid #B8DFDF", borderRadius: "20px", padding: "36px 32px", boxShadow: "0 8px 32px rgba(29,58,56,0.1)" }}>
                   <div style={{ textAlign: "center", marginBottom: "28px" }}>
-                    <div style={{ display: "inline-block", background: "#FEF3D0", color: "#C47708", fontSize: "12px", fontWeight: 700, letterSpacing: ".08em", textTransform: "uppercase", padding: "5px 14px", borderRadius: "20px", marginBottom: "16px" }}>
+                    <div style={{ display: "inline-block", background: "#E0F2F2", color: "#1A5F5F", fontSize: "12px", fontWeight: 700, letterSpacing: ".08em", textTransform: "uppercase", padding: "5px 14px", borderRadius: "20px", marginBottom: "16px" }}>
                       One-time payment
                     </div>
                     <div style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "52px", fontWeight: 800, color: A.navy, lineHeight: 1 }}>

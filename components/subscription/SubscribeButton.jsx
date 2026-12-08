@@ -62,7 +62,7 @@ export default function SubscribeButton() {
         description: "1-Case Plan — ₹499",
         order_id: orderData.orderId,
         prefill: { name: form.name, email: form.email, contact: form.phone },
-        theme: { color: "#E8920A" },
+        theme: { color: "#1D4A47" },
         modal: { ondismiss: () => setStatus("idle") },
         handler: async (response) => {
           setStatus("loading");
@@ -102,7 +102,7 @@ export default function SubscribeButton() {
     disabled: isBusy,
     style: {
       width: "100%", height: "48px", padding: "0 14px",
-      borderRadius: "8px", border: `1px solid ${errors[name] ? "#dc3545" : "#EDE7D9"}`,
+      borderRadius: "8px", border: `1px solid ${errors[name] ? "#dc3545" : "#D6ECEC"}`,
       fontSize: "14px", background: "#fff", outline: "none",
     },
   });
@@ -137,7 +137,7 @@ export default function SubscribeButton() {
         onClick={handleSubscribe}
         disabled={isBusy}
         style={{
-          width: "100%", background: isBusy ? "#c5a062" : "#E8920A",
+          width: "100%", background: isBusy ? "#2D6868" : "#1D4A47",
           color: "#fff", border: "none", borderRadius: "12px",
           padding: "14px 24px", fontSize: "15px", fontWeight: 700,
           cursor: isBusy ? "not-allowed" : "pointer", transition: "background 0.2s",
@@ -156,7 +156,7 @@ export default function SubscribeButton() {
         )}
       </button>
 
-      <p style={{ textAlign: "center", fontSize: "11px", color: "#5C7089", marginTop: "10px" }}>
+      <p style={{ textAlign: "center", fontSize: "11px", color: "#4A6060", marginTop: "10px" }}>
         🔒 Secured by Razorpay · UPI, Cards, Net Banking accepted
       </p>
 

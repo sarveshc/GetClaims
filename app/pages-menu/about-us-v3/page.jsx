@@ -64,11 +64,11 @@ const AboutUsV3 = () => {
       Theme Inner Banner
       ============================================== 
       */}
-      <div style={{ background: "#FFFBF3", borderBottom: "1px solid #EDE7D9", padding: "148px 0 60px", textAlign: "center" }}>
+      <div style={{ background: "#F5FAFA", borderBottom: "1px solid #D6ECEC", padding: "148px 0 60px", textAlign: "center" }}>
         <div className="container">
-          <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", color: "#E8920A", marginBottom: "12px" }}>Our story</p>
-          <h1 style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(28px, 4vw, 48px)", fontWeight: 700, color: "#1C354F", marginBottom: "16px" }}>About Us</h1>
-          <p style={{ fontSize: "17px", color: "#5C7089", maxWidth: "640px", margin: "0 auto" }}>
+          <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", color: "#1D4A47", marginBottom: "12px" }}>Our story</p>
+          <h1 style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(28px, 4vw, 48px)", fontWeight: 700, color: "#1D3A38", marginBottom: "16px" }}>About Us</h1>
+          <p style={{ fontSize: "17px", color: "#4A6060", maxWidth: "640px", margin: "0 auto" }}>
             At GetClaims, we help resolve claims and financial disputes of every nature with expert guidance and professional support. Our team ensures your concerns are properly addressed and helps you secure a fair and rightful resolution.
           </p>
         </div>
@@ -100,17 +100,17 @@ const AboutUsV3 = () => {
         ============================================== 
         */}
       <div className="fancy-feature-fiftyFour p-30 mt-150 lg-mt-90">
-        <div className="bg-wrapper position-relative zn2 pt-140 lg-pt-60 pb-140 lg-pb-60" style={{ background: "#FFFBF3" }}>
+        <div className="bg-wrapper position-relative zn2 pt-140 lg-pt-60 pb-140 lg-pb-60" style={{ background: "#F5FAFA" }}>
           <div className="container">
             <div className="row">
               <div className="col-lg-4" data-aos="fade-right">
                 <div className="title-style-one mt-30">
-                  <div className="sc-title text-uppercase" style={{ color: "#E8920A" }}>Why us?</div>
-                  <h2 style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontWeight: 700, color: "#1C354F" }}>
-                    Why <span style={{ color: "#E8920A" }}>choose</span> GetClaims.
+                  <div className="sc-title text-uppercase" style={{ color: "#1D4A47" }}>Why us?</div>
+                  <h2 style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontWeight: 700, color: "#1D3A38" }}>
+                    Why <span style={{ color: "#1D7070" }}>choose</span> GetClaims.
                   </h2>
                 </div>
-                <p className="text-lg mt-40 lg-mt-20" style={{ color: "#5C7089" }}>
+                <p className="text-lg mt-40 lg-mt-20" style={{ color: "#4A6060" }}>
                   From your first call to the final settlement, we handle the
                   paperwork, the correspondence, and the escalation — so you
                   know exactly where your case stands at every stage.
@@ -173,8 +173,8 @@ const AboutUsV3 = () => {
       <div className="pt-100 pb-80 lg-pt-60 lg-pb-60">
         <div className="container">
           <div className="text-center mb-60 lg-mb-40">
-            <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", color: "#E8920A", marginBottom: "12px" }}>How It Works</p>
-            <h2 style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(22px, 4vw, 36px)", fontWeight: 700, color: "#1C354F" }}>
+            <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", color: "#1D4A47", marginBottom: "12px" }}>How It Works</p>
+            <h2 style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(22px, 4vw, 36px)", fontWeight: 700, color: "#1D3A38" }}>
               How We Help You, Step by Step
             </h2>
           </div>
@@ -210,20 +210,20 @@ const AboutUsV3 = () => {
                 <div
                   style={{
                     background: "#fff",
-                    border: "1px solid #EDE7D9",
+                    border: "1px solid #D6ECEC",
                     borderRadius: "16px",
                     padding: "32px 28px",
                     height: "100%",
-                    boxShadow: "0 4px 20px rgba(28,53,79,0.06)",
+                    boxShadow: "0 4px 20px rgba(29,58,56,0.06)",
                   }}
                 >
-                  <div style={{ fontSize: "40px", fontWeight: 800, color: "#EDE7D9", lineHeight: 1, marginBottom: "14px" }}>
+                  <div style={{ fontSize: "40px", fontWeight: 800, color: "#D6ECEC", lineHeight: 1, marginBottom: "14px" }}>
                     {step.num}
                   </div>
-                  <h3 style={{ fontSize: "18px", fontWeight: 700, color: "#1C354F", marginBottom: "10px" }}>
+                  <h3 style={{ fontSize: "18px", fontWeight: 700, color: "#1D3A38", marginBottom: "10px" }}>
                     {step.title}
                   </h3>
-                  <p style={{ fontSize: "14px", color: "#5C7089", lineHeight: "1.7", margin: 0 }}>
+                  <p style={{ fontSize: "14px", color: "#4A6060", lineHeight: "1.7", margin: 0 }}>
                     {step.desc}
                   </p>
                 </div>
@@ -239,25 +239,25 @@ const AboutUsV3 = () => {
         What We Handle
         ==============================================
         */}
-      <div className="pt-40 pb-80 lg-pt-20 lg-pb-60" style={{ background: "#FFFBF3" }}>
+      <div className="pt-40 pb-80 lg-pt-20 lg-pb-60" style={{ background: "#F5FAFA" }}>
         <div className="container">
           <div className="text-center mb-60 lg-mb-40">
-            <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", color: "#E8920A", marginBottom: "12px" }}>Our Coverage</p>
-            <h2 style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(22px, 4vw, 36px)", fontWeight: 700, color: "#1C354F" }}>
+            <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", color: "#1D4A47", marginBottom: "12px" }}>Our Coverage</p>
+            <h2 style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(22px, 4vw, 36px)", fontWeight: 700, color: "#1D3A38" }}>
               What We Handle
             </h2>
           </div>
 
           <div className="row gx-4 gy-4">
             <div className="col-lg-6">
-              <div style={{ background: "#fff", border: "1px solid #EDE7D9", borderRadius: "16px", padding: "32px 28px", height: "100%", boxShadow: "0 4px 20px rgba(28,53,79,0.06)" }}>
-                <h3 style={{ fontSize: "18px", fontWeight: 700, color: "#1C354F", marginBottom: "16px" }}>
+              <div style={{ background: "#fff", border: "1px solid #D6ECEC", borderRadius: "16px", padding: "32px 28px", height: "100%", boxShadow: "0 4px 20px rgba(29,58,56,0.06)" }}>
+                <h3 style={{ fontSize: "18px", fontWeight: 700, color: "#1D3A38", marginBottom: "16px" }}>
                   Types of Insurance
                 </h3>
                 <ul style={{ listStyle: "none", margin: 0, padding: 0 }}>
                   {["Health Insurance", "Life Insurance", "Motor / Vehicle Insurance", "Home Insurance", "Travel Insurance"].map((item, i) => (
-                    <li key={i} style={{ display: "flex", alignItems: "center", gap: "10px", padding: "8px 0", fontSize: "14px", color: "#5C7089" }}>
-                      <span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#E8920A", flexShrink: 0 }} />
+                    <li key={i} style={{ display: "flex", alignItems: "center", gap: "10px", padding: "8px 0", fontSize: "14px", color: "#4A6060" }}>
+                      <span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#1D4A47", flexShrink: 0 }} />
                       {item}
                     </li>
                   ))}
@@ -265,14 +265,14 @@ const AboutUsV3 = () => {
               </div>
             </div>
             <div className="col-lg-6">
-              <div style={{ background: "#fff", border: "1px solid #EDE7D9", borderRadius: "16px", padding: "32px 28px", height: "100%", boxShadow: "0 4px 20px rgba(28,53,79,0.06)" }}>
-                <h3 style={{ fontSize: "18px", fontWeight: 700, color: "#1C354F", marginBottom: "16px" }}>
+              <div style={{ background: "#fff", border: "1px solid #D6ECEC", borderRadius: "16px", padding: "32px 28px", height: "100%", boxShadow: "0 4px 20px rgba(29,58,56,0.06)" }}>
+                <h3 style={{ fontSize: "18px", fontWeight: 700, color: "#1D3A38", marginBottom: "16px" }}>
                   Types of Disputes
                 </h3>
                 <ul style={{ listStyle: "none", margin: 0, padding: 0 }}>
                   {["Claim Rejection", "Delayed Claim Processing", "Short / Partial Settlement", "Mis-selling of Policy", "Policy Cancellation / Refund", "Non-disclosure Rejection"].map((item, i) => (
-                    <li key={i} style={{ display: "flex", alignItems: "center", gap: "10px", padding: "8px 0", fontSize: "14px", color: "#5C7089" }}>
-                      <span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#E8920A", flexShrink: 0 }} />
+                    <li key={i} style={{ display: "flex", alignItems: "center", gap: "10px", padding: "8px 0", fontSize: "14px", color: "#4A6060" }}>
+                      <span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#1D4A47", flexShrink: 0 }} />
                       {item}
                     </li>
                   ))}

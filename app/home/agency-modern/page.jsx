@@ -23,14 +23,14 @@ const videoJsonLd = {
 };
 
 const A = {
-  bg:          "#FFFBF3",
+  bg:          "#F5FAFA",
   card:        "#FFFFFF",
-  amber:       "#E8920A",
-  amberPale:   "#FEF3D0",
-  amberBorder: "#FDDFA0",
-  navy:        "#1C354F",
-  muted:       "#5C7089",
-  border:      "#EDE7D9",
+  amber:       "#1D4A47",
+  amberPale:   "#E0F2F2",
+  amberBorder: "#B8DFDF",
+  navy:        "#1D3A38",
+  muted:       "#4A6060",
+  border:      "#D6ECEC",
 };
 
 const AgencyModern = () => {
@@ -66,7 +66,7 @@ const AgencyModern = () => {
             {[
               {
                 icon: (
-                  <svg viewBox="0 0 24 24" fill="none" stroke="#E8920A" strokeWidth="1.8" width="28" height="28">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#1D4A47" strokeWidth="1.8" width="28" height="28">
                     <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
                   </svg>
                 ),
@@ -75,7 +75,7 @@ const AgencyModern = () => {
               },
               {
                 icon: (
-                  <svg viewBox="0 0 24 24" fill="none" stroke="#E8920A" strokeWidth="1.8" width="28" height="28">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#1D4A47" strokeWidth="1.8" width="28" height="28">
                     <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
                     <line x1="9" y1="12" x2="15" y2="12"/>
                   </svg>
@@ -85,7 +85,7 @@ const AgencyModern = () => {
               },
               {
                 icon: (
-                  <svg viewBox="0 0 24 24" fill="none" stroke="#E8920A" strokeWidth="1.8" width="28" height="28">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#1D4A47" strokeWidth="1.8" width="28" height="28">
                     <rect x="1" y="3" width="15" height="13" rx="2"/>
                     <path d="M16 8h4l3 5v3h-7V8z"/>
                     <circle cx="5.5" cy="18.5" r="2.5"/>
@@ -97,7 +97,7 @@ const AgencyModern = () => {
               },
               {
                 icon: (
-                  <svg viewBox="0 0 24 24" fill="none" stroke="#E8920A" strokeWidth="1.8" width="28" height="28">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#1D4A47" strokeWidth="1.8" width="28" height="28">
                     <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
                     <polyline points="14 2 14 8 20 8"/>
                     <line x1="12" y1="12" x2="12" y2="17"/>

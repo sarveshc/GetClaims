@@ -13,7 +13,7 @@ const SubscriptionSuccess = ({ searchParams }) => {
   return (
     <>
       <Header />
-      <div style={{ background: "#FFFBF3", minHeight: "80vh", padding: "148px 0 80px" }}>
+      <div style={{ background: "#F5FAFA", minHeight: "80vh", padding: "148px 0 80px" }}>
         <div className="container">
           <div className="row justify-content-center">
             <div className="col-lg-6 col-md-8 text-center">
@@ -29,35 +29,35 @@ const SubscriptionSuccess = ({ searchParams }) => {
                 </svg>
               </div>
 
-              <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", color: "#E8920A", marginBottom: "12px" }}>
+              <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", color: "#1D4A47", marginBottom: "12px" }}>
                 Payment Successful
               </p>
               <h1 style={{
                 fontFamily: "var(--font-playfair), Georgia, serif",
                 fontSize: "clamp(26px, 4vw, 38px)", fontWeight: 700,
-                color: "#1C354F", marginBottom: "16px",
+                color: "#1D3A38", marginBottom: "16px",
               }}>
                 Welcome, {name}!
               </h1>
-              <p style={{ fontSize: "16px", color: "#5C7089", lineHeight: "1.7", marginBottom: "32px" }}>
-                Your <strong style={{ color: "#1C354F" }}>GetClaims Case Plan</strong> is now active.
+              <p style={{ fontSize: "16px", color: "#4A6060", lineHeight: "1.7", marginBottom: "32px" }}>
+                Your <strong style={{ color: "#1D3A38" }}>GetClaims Case Plan</strong> is now active.
                 Our team will contact you within 24 hours to review your documents and begin work on your case.
               </p>
 
               {/* Membership card */}
               <div style={{
-                background: "#1C354F", borderRadius: "16px", padding: "28px 32px",
+                background: "#1D3A38", borderRadius: "16px", padding: "28px 32px",
                 marginBottom: "32px", textAlign: "left",
               }}>
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", flexWrap: "wrap", gap: "12px" }}>
                   <div>
-                    <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: ".1em", textTransform: "uppercase", color: "#FDDFA0", marginBottom: "6px" }}>
+                    <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: ".1em", textTransform: "uppercase", color: "#B8DFDF", marginBottom: "6px" }}>
                       GetClaims Member
                     </p>
                     <p style={{ fontSize: "20px", fontWeight: 700, color: "#fff", margin: 0 }}>{name}</p>
                   </div>
                   <div style={{
-                    background: "#E8920A", color: "#fff", borderRadius: "20px",
+                    background: "#1D4A47", color: "#fff", borderRadius: "20px",
                     padding: "6px 16px", fontSize: "13px", fontWeight: 700,
                   }}>
                     Active
@@ -80,10 +80,10 @@ const SubscriptionSuccess = ({ searchParams }) => {
 
               {/* Benefits */}
               <div style={{
-                background: "#fff", border: "1px solid #EDE7D9", borderRadius: "12px",
+                background: "#fff", border: "1px solid #D6ECEC", borderRadius: "12px",
                 padding: "24px 28px", marginBottom: "32px", textAlign: "left",
               }}>
-                <p style={{ fontSize: "13px", fontWeight: 700, color: "#1C354F", marginBottom: "16px" }}>
+                <p style={{ fontSize: "13px", fontWeight: 700, color: "#1D3A38", marginBottom: "16px" }}>
                   What your case plan includes:
                 </p>
                 {[
@@ -93,7 +93,7 @@ const SubscriptionSuccess = ({ searchParams }) => {
                   "Dedicated case manager assigned",
                   "No hidden charges at any stage",
                 ].map((item, i) => (
-                  <div key={i} style={{ display: "flex", alignItems: "center", gap: "10px", padding: "6px 0", fontSize: "14px", color: "#5C7089" }}>
+                  <div key={i} style={{ display: "flex", alignItems: "center", gap: "10px", padding: "6px 0", fontSize: "14px", color: "#4A6060" }}>
                     <span style={{ width: "20px", height: "20px", borderRadius: "50%", background: "#DCFCE7", color: "#15803D", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "11px", fontWeight: 700, flexShrink: 0 }}>✓</span>
                     {item}
                   </div>
@@ -101,14 +101,14 @@ const SubscriptionSuccess = ({ searchParams }) => {
               </div>
 
               <Link href="/contact/contact-v2" style={{
-                background: "#E8920A", color: "#fff", padding: "14px 32px",
+                background: "#1D4A47", color: "#fff", padding: "14px 32px",
                 borderRadius: "12px", fontSize: "15px", fontWeight: 600,
                 textDecoration: "none", display: "inline-block", marginBottom: "16px",
               }}>
                 Submit Your Case Now
               </Link>
               <br />
-              <Link href="/" style={{ fontSize: "14px", color: "#5C7089", textDecoration: "none" }}>
+              <Link href="/" style={{ fontSize: "14px", color: "#4A6060", textDecoration: "none" }}>
                 ← Back to Home
               </Link>
 
