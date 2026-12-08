@@ -36,9 +36,9 @@ const Header = () => {
               <Image
                 src="/images/logo/logo_teal.png"
                 alt="GetClaims logo"
-                width={160}
-                height={54}
-                style={{ objectFit: "contain", maxHeight: "54px", width: "auto" }}
+                width={1500}
+                height={706}
+                style={{ height: "50px", width: "auto", objectFit: "contain" }}
                 priority
               />
             </Link>
