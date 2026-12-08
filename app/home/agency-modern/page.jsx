@@ -258,7 +258,7 @@ const AgencyModern = () => {
         <div className="container">
           <div className="row align-items-center gy-4">
             <div className="col-lg-8">
-              <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", color: A.amber, marginBottom: "10px" }}>
+              <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", color: "#7DD3D0", marginBottom: "10px" }}>
                 Annual subscription
               </p>
               <h2 style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(22px, 3vw, 34px)", fontWeight: 700, color: "#fff", marginBottom: "12px" }}>
@@ -298,7 +298,7 @@ const AgencyModern = () => {
         <div className="container text-center">
           <p style={{
             fontSize: "11px", fontWeight: "700", letterSpacing: ".12em",
-            textTransform: "uppercase", color: A.amber, marginBottom: "16px",
+            textTransform: "uppercase", color: "#7DD3D0", marginBottom: "16px",
           }}>
             No fee unless we win
           </p>

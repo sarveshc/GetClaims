@@ -113,8 +113,8 @@ const SubscribePage = () => (
             { num: "₹3 Cr+", label: "Recovered for clients" },
           ].map((s, i) => (
             <div key={i} className="col-4" style={{ borderRight: i < 2 ? "1px solid rgba(255,255,255,.15)" : "none" }}>
-              <div style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(20px, 3vw, 30px)", fontWeight: 700, color: A.amber }}>{s.num}</div>
-              <div style={{ fontSize: "13px", color: "rgba(255,255,255,.6)", marginTop: "4px" }}>{s.label}</div>
+              <div style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(20px, 3vw, 30px)", fontWeight: 700, color: "#7DD3D0" }}>{s.num}</div>
+              <div style={{ fontSize: "13px", color: "rgba(255,255,255,.75)", marginTop: "4px" }}>{s.label}</div>
             </div>
           ))}
         </div>

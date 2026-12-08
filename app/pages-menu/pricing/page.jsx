@@ -182,7 +182,7 @@ const PricingPage = () => {
             <div className="col-lg-10">
               <div style={{ background: "#1D3A38", borderRadius: "20px", padding: "48px 40px", display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "24px" }}>
                 <div>
-                  <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", color: "#1D4A47", marginBottom: "10px" }}>
+                  <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", color: "#7DD3D0", marginBottom: "10px" }}>
                     Flat-fee option
                   </p>
                   <h2 style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(22px, 3vw, 32px)", fontWeight: 700, color: "#fff", marginBottom: "10px" }}>
