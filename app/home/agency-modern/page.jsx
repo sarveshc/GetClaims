@@ -152,26 +152,67 @@ const AgencyModern = () => {
       </section>
 
       {/* ── Trust stats ─────────────────────────────────────────── */}
-      <section style={{ background: A.card, borderBottom: `1px solid ${A.border}` }}>
+      <section style={{ background: A.card, borderBottom: `1px solid ${A.border}`, padding: "40px 0" }}>
         <div className="container">
-          <div className="row text-center">
+          <div className="row g-3">
             {[
-              { num: "50+",    label: "Claims successfully resolved" },
-              { num: "100%",   label: "Success rate across all cases" },
-              { num: "₹3 Cr+", label: "Total recovered for clients" },
+              {
+                icon: (
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" width="26" height="26">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    <path d="M9 12l2 2 4-4"/>
+                  </svg>
+                ),
+                num: "50+",
+                label: "Claims successfully resolved",
+              },
+              {
+                icon: (
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" width="26" height="26">
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                    <polyline points="22 4 12 14.01 9 11.01"/>
+                  </svg>
+                ),
+                num: "100%",
+                label: "Success rate across all cases",
+              },
+              {
+                icon: (
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" width="26" height="26">
+                    <line x1="12" y1="1" x2="12" y2="23"/>
+                    <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                  </svg>
+                ),
+                num: "₹3 Cr+",
+                label: "Total recovered for clients",
+              },
             ].map((s, i) => (
-              <div key={i} className="col-4" style={{
-                padding: "28px 16px",
-                borderRight: i < 2 ? `1px solid ${A.border}` : "none",
-              }}>
+              <div key={i} className="col-lg-4 col-6">
                 <div style={{
-                  fontFamily: "var(--font-playfair), Georgia, serif",
-                  fontSize: "clamp(24px, 3vw, 34px)", fontWeight: "700", color: A.amber,
+                  display: "flex",
+                  alignItems: "center",
+                  gap: "12px",
+                  background: "#fff",
+                  border: `1px solid ${A.border}`,
+                  borderRadius: "10px",
+                  padding: "16px",
+                  minHeight: "72px",
+                  color: A.amber,
                 }}>
-                  {s.num}
-                </div>
-                <div style={{ fontSize: "13px", color: A.muted, marginTop: "4px" }}>
-                  {s.label}
+                  <span style={{ flexShrink: 0 }}>{s.icon}</span>
+                  <div style={{ flex: 1 }}>
+                    <div style={{
+                      fontSize: "clamp(18px, 2vw, 22px)",
+                      fontWeight: "700",
+                      color: A.navy,
+                      lineHeight: 1.1,
+                    }}>
+                      {s.num}
+                    </div>
+                    <div style={{ fontSize: "12px", fontWeight: "600", color: A.muted, marginTop: "4px", lineHeight: "1.35" }}>
+                      {s.label}
+                    </div>
+                  </div>
                 </div>
               </div>
             ))}
