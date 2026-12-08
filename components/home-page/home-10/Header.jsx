@@ -32,10 +32,13 @@ const Header = () => {
         <div className="d-flex 88 align-items-center justify-content-between">
           <div className="logo order-lg-0">
             <Link href="/" style={{ textDecoration: "none", display: "flex", alignItems: "center", gap: "9px" }}>
-              <svg width="34" height="40" viewBox="0 0 34 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M2 20 Q2 2 17 2 Q32 2 32 20Z" fill="#1D4A47"/>
-                <path d="M10 20 Q10 6 17 2 Q24 6 24 20Z" fill="rgba(255,255,255,0.14)"/>
-                <path d="M17 20 L17 33 Q17 39 12 39" stroke="#1D3A38" strokeWidth="1.8" fill="none" strokeLinecap="round"/>
+              <svg width="40" height="48" viewBox="0 0 40 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                {/* 3-lobe umbrella dome — matches original shape, teal instead of orange */}
+                <path d="M1 24 C1 3 14 2 14 24 C14 2 26 2 26 24 C26 2 39 3 39 24 Z" fill="#1D7070"/>
+                {/* subtle centre-lobe highlight */}
+                <path d="M14 24 C14 2 26 2 26 24" fill="rgba(255,255,255,0.10)"/>
+                {/* handle */}
+                <path d="M20 24 L20 39 Q20 46 14 46" stroke="#1D3A38" strokeWidth="2" fill="none" strokeLinecap="round"/>
               </svg>
               <span style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "19px", fontWeight: "700", color: "#1D3A38", lineHeight: 1, whiteSpace: "nowrap" }}>
                 get<span style={{ color: "#1D7070" }}>claims</span>.in
