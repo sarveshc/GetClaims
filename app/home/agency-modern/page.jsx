@@ -117,13 +117,15 @@ const AgencyModern = () => {
                     display: "flex",
                     alignItems: "center",
                     gap: "12px",
-                    background: "#fff",
-                    border: `1px solid ${A.border}`,
+                    background: A.amberPale,
+                    border: `1px solid ${A.amberBorder}`,
+                    borderLeft: `4px solid ${A.amber}`,
                     borderRadius: "10px",
                     padding: "16px",
                     textDecoration: "none",
                     minHeight: "72px",
                     color: A.amber,
+                    boxShadow: "0 2px 8px rgba(29,74,71,0.08)",
                   }}
                 >
                   <span style={{ flexShrink: 0 }}>{s.icon}</span>
@@ -193,12 +195,14 @@ const AgencyModern = () => {
                   display: "flex",
                   alignItems: "center",
                   gap: "12px",
-                  background: "#fff",
-                  border: `1px solid ${A.border}`,
+                  background: A.amberPale,
+                  border: `1px solid ${A.amberBorder}`,
+                  borderLeft: `4px solid ${A.amber}`,
                   borderRadius: "10px",
                   padding: "16px",
                   minHeight: "72px",
                   color: A.amber,
+                  boxShadow: "0 2px 8px rgba(29,74,71,0.08)",
                 }}>
                   <span style={{ flexShrink: 0 }}>{s.icon}</span>
                   <div style={{ flex: 1 }}>

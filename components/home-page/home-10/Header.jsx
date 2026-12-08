@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import MainMenu from "../../header/MainMenu";
 import Link from "next/link";
+import Image from "next/image";
 
 const Header = () => {
   const [navbar, setNavbar] = useState(false);
@@ -31,21 +32,15 @@ const Header = () => {
       <div className="inner-content position-relative">
         <div className="d-flex 88 align-items-center justify-content-between">
           <div className="logo order-lg-0">
-            <Link href="/" style={{ textDecoration: "none", display: "flex", alignItems: "center", gap: "9px" }}>
-              <svg width="44" height="52" viewBox="0 0 44 52" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <g transform="rotate(-30, 22, 20)">
-                  <path d="M4 20 A18 18 0 0 1 40 20 Z" fill="#8847CC"/>
-                  <line x1="22" y1="20" x2="4" y2="20" stroke="#1A0050" strokeWidth="1.5"/>
-                  <line x1="22" y1="20" x2="10" y2="8" stroke="#1A0050" strokeWidth="1.5"/>
-                  <line x1="22" y1="20" x2="22" y2="2" stroke="#1A0050" strokeWidth="1.5"/>
-                  <line x1="22" y1="20" x2="34" y2="8" stroke="#1A0050" strokeWidth="1.5"/>
-                  <line x1="22" y1="20" x2="40" y2="20" stroke="#1A0050" strokeWidth="1.5"/>
-                  <line x1="22" y1="20" x2="22" y2="46" stroke="#1A0050" strokeWidth="2.5" strokeLinecap="round"/>
-                </g>
-              </svg>
-              <span style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "19px", fontWeight: "700", color: "#1D3A38", lineHeight: 1, whiteSpace: "nowrap" }}>
-                get<span style={{ color: "#1D7070" }}>claims</span>.in
-              </span>
+            <Link href="/" style={{ textDecoration: "none", display: "flex", alignItems: "center" }}>
+              <Image
+                src="/images/logo/logo_teal.png"
+                alt="GetClaims logo"
+                width={160}
+                height={54}
+                style={{ objectFit: "contain", maxHeight: "54px", width: "auto" }}
+                priority
+              />
             </Link>
           </div>
           <div className="right-widget ms-auto d-flex align-items-center order-lg-3">
