@@ -10573,18 +10573,17 @@ body .btn-twentySix:hover:after {
 
 // GetClaims scenario card
 .gc-scenario-card {
-  display: block;
-  text-decoration: none;
-  border-radius: 14px;
+  display: flex !important;
+  text-decoration: none !important;
+  border-radius: 10px;
   height: 100%;
-  transition: border-color .18s, background .18s;
+  transition: border-color .18s, background .18s, box-shadow .18s;
 }
 .gc-scenario-card:hover {
-  border-color: #1D7070 !important;
+  border-color: #1D4A47 !important;
   background: #EEF9F9 !important;
-}
-.gc-scenario-card:hover .gc-scenario-arrow {
-  text-decoration: underline;
+  box-shadow: 0 4px 16px rgba(29,74,71,0.10);
+  text-decoration: none !important;
 }
 
 // GetClaims WhatsApp float

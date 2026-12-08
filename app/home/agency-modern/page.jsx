@@ -53,39 +53,42 @@ const AgencyModern = () => {
       </section>
 
       {/* ── Scenario selector ───────────────────────────────────── */}
-      <section style={{ background: A.card, borderBottom: `1px solid ${A.border}`, padding: "48px 0 44px" }}>
+      <section style={{ background: A.card, borderBottom: `1px solid ${A.border}`, padding: "40px 0" }}>
         <div className="container">
-          <p style={{
-            textAlign: "center", fontSize: "12px", fontWeight: "700",
-            letterSpacing: ".1em", textTransform: "uppercase",
-            color: A.muted, marginBottom: "28px",
+          <h2 style={{
+            fontSize: "clamp(20px, 2.5vw, 26px)",
+            fontWeight: "700",
+            color: A.navy,
+            marginBottom: "20px",
+            fontFamily: "var(--font-playfair), Georgia, serif",
           }}>
             What happened with your claim?
-          </p>
+          </h2>
           <div className="row g-3">
             {[
               {
                 icon: (
-                  <svg viewBox="0 0 24 24" fill="none" stroke="#1D4A47" strokeWidth="1.8" width="28" height="28">
-                    <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" width="26" height="26">
+                    <rect x="1" y="4" width="22" height="16" rx="2"/>
+                    <path d="M1 10h22M5 15h3M12 15h2"/>
                   </svg>
                 ),
                 label: "Cashless treatment denied",
-                sub: "Hospital rejected your health card mid-treatment",
               },
               {
                 icon: (
-                  <svg viewBox="0 0 24 24" fill="none" stroke="#1D4A47" strokeWidth="1.8" width="28" height="28">
-                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-                    <line x1="9" y1="12" x2="15" y2="12"/>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" width="26" height="26">
+                    <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/>
+                    <circle cx="12" cy="7" r="4"/>
+                    <line x1="18" y1="8" x2="22" y2="12"/>
+                    <line x1="22" y1="8" x2="18" y2="12"/>
                   </svg>
                 ),
-                label: "Life / LIC claim rejected",
-                sub: "Claim denied after paying premiums for years",
+                label: "Life claim rejected",
               },
               {
                 icon: (
-                  <svg viewBox="0 0 24 24" fill="none" stroke="#1D4A47" strokeWidth="1.8" width="28" height="28">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" width="26" height="26">
                     <rect x="1" y="3" width="15" height="13" rx="2"/>
                     <path d="M16 8h4l3 5v3h-7V8z"/>
                     <circle cx="5.5" cy="18.5" r="2.5"/>
@@ -93,49 +96,54 @@ const AgencyModern = () => {
                   </svg>
                 ),
                 label: "Motor claim underpaid",
-                sub: "Insurer paid far less than your vehicle's IDV",
               },
               {
                 icon: (
-                  <svg viewBox="0 0 24 24" fill="none" stroke="#1D4A47" strokeWidth="1.8" width="28" height="28">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" width="26" height="26">
                     <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
                     <polyline points="14 2 14 8 20 8"/>
-                    <line x1="12" y1="12" x2="12" y2="17"/>
-                    <line x1="12" y1="10" x2="12.01" y2="10"/>
+                    <line x1="12" y1="12" x2="12" y2="16"/>
+                    <line x1="12" y1="18" x2="12.01" y2="18"/>
                   </svg>
                 ),
-                label: "Policy mis-sold or cancelled",
-                sub: "Terms didn't match what agent promised you",
+                label: "Policy mis-sold",
               },
             ].map((s, i) => (
-              <div key={i} className="col-lg-3 col-md-6">
+              <div key={i} className="col-lg-3 col-6">
                 <Link
                   href="/contact/contact-v2"
                   className="gc-scenario-card"
                   style={{
-                    background: A.bg,
-                    border: `1.5px solid ${A.border}`,
-                    padding: "22px 20px",
+                    display: "flex",
+                    alignItems: "center",
+                    gap: "12px",
+                    background: "#fff",
+                    border: `1px solid ${A.border}`,
+                    borderRadius: "10px",
+                    padding: "16px",
+                    textDecoration: "none",
+                    minHeight: "72px",
+                    color: A.amber,
                   }}
                 >
-                  <div style={{ marginBottom: "14px" }}>{s.icon}</div>
-                  <div style={{
-                    fontSize: "15px", fontWeight: "700",
-                    color: A.navy, marginBottom: "6px",
+                  <span style={{ flexShrink: 0 }}>{s.icon}</span>
+                  <span style={{
+                    fontSize: "13px",
+                    fontWeight: "600",
+                    color: A.navy,
+                    flex: 1,
+                    lineHeight: "1.35",
                   }}>
                     {s.label}
-                  </div>
-                  <div style={{
-                    fontSize: "13px", color: A.muted,
-                    lineHeight: "1.6", marginBottom: "16px",
+                  </span>
+                  <span style={{
+                    color: A.amber,
+                    fontSize: "16px",
+                    flexShrink: 0,
+                    lineHeight: 1,
                   }}>
-                    {s.sub}
-                  </div>
-                  <div className="gc-scenario-arrow" style={{
-                    fontSize: "13px", fontWeight: "700", color: A.amber,
-                  }}>
-                    Get help →
-                  </div>
+                    →
+                  </span>
                 </Link>
               </div>
             ))}
