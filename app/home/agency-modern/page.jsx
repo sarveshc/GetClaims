@@ -258,7 +258,7 @@ const AgencyModern = () => {
                 Annual subscription
               </p>
               <h2 style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(22px, 3vw, 34px)", fontWeight: 700, color: "#fff", marginBottom: "12px" }}>
-                Year-Round Claim Protection for <span style={{ color: A.amber }}>₹999</span>
+                Year-Round Claim Protection for <span style={{ color: "#7DD3D0" }}>₹999</span>
               </h2>
               <p style={{ fontSize: "15px", color: "rgba(255,255,255,.65)", lineHeight: "1.7", marginBottom: "0", maxWidth: "520px" }}>
                 Subscribe annually and get expert coverage for all your insurance disputes — complaint drafting, IRDAI & Ombudsman filing, and dedicated follow-up throughout the year.
