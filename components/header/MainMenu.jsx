@@ -40,10 +40,11 @@ const MainMenu = () => {
             <div className="logo">
               <Link href="/" className="d-block">
                 <Image
-                  src="/images/logo/logo_01.png"
-                  alt="logo"
-                  width={95}
-                  height={45}
+                  src="/images/logo/logo_yellow.png"
+                  alt="GetClaims logo"
+                  width={1500}
+                  height={706}
+                  style={{ height: "48px", width: "auto", objectFit: "contain" }}
                 />
               </Link>
             </div>

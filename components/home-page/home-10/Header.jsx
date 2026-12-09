@@ -31,14 +31,14 @@ const Header = () => {
     >
       <div className="inner-content position-relative">
         <div className="d-flex 88 align-items-center justify-content-between">
-          <div className="logo order-lg-0">
+          <div className="logo order-lg-0" style={{ display: "flex", alignItems: "center" }}>
             <Link href="/" style={{ textDecoration: "none", display: "flex", alignItems: "center" }}>
               <Image
-                src="/images/logo/logo_teal.png"
+                src="/images/logo/logo_yellow.png"
                 alt="GetClaims logo"
                 width={1500}
                 height={706}
-                style={{ height: "50px", width: "auto", objectFit: "contain" }}
+                style={{ height: "64px", width: "auto", objectFit: "contain", filter: "drop-shadow(0 2px 6px rgba(29,58,56,0.10))" }}
                 priority
               />
             </Link>
