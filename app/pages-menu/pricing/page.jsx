@@ -73,7 +73,7 @@ const faqs = [
   },
   {
     q: "How much is the success fee?",
-    a: "The success fee depends on the complexity and value of your case. It typically ranges between 10% and 20% of the settled amount. The exact percentage is agreed with you transparently before we begin work — no surprises.",
+    a: "Success fee not exceeding 10% of claim amount. The exact fee is agreed with you transparently in writing before we begin work — no surprises.",
   },
   {
     q: "Are there any hidden charges?",
@@ -144,8 +144,9 @@ const PricingPage = () => {
                 <div
                   style={{
                     display: "inline-block",
-                    background: "#1D4A47",
-                    color: "#fff",
+                    background: "rgba(125,211,208,0.15)",
+                    border: "1px solid rgba(125,211,208,0.4)",
+                    color: "#7DD3D0",
                     fontSize: "13px",
                     fontWeight: 700,
                     letterSpacing: "1px",
@@ -167,7 +168,7 @@ const PricingPage = () => {
                   }}
                 >
                   No Win,{" "}
-                  <span style={{ color: "#1D4A47" }}>No Fee</span>
+                  <span style={{ color: "#7DD3D0" }}>No Fee</span>
                 </h2>
               </div>
             </div>

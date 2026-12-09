@@ -222,7 +222,7 @@ const MainMenu = () => {
               data-bs-auto-close="outside"
               aria-expanded="false"
             >
-              Contact
+              Contact Us
             </a>
             {/* <ul className="dropdown-menu">
               {contactItems.map((contact, index) => (

@@ -68,29 +68,25 @@ const TermsPage = () => {
       <Header />
 
       {/* Banner */}
-      <div className="inner-banner-three text-center p-30">
-        <div
-          className="bg-wrapper text-center"
-          style={{ backgroundImage: "url(/images/assets/bg-17.svg)" }}
-        >
-          <div className="container">
-            <div className="title-style-five">
-              <h2 className="main-title tx-dark fw-bold">Terms &amp; Conditions</h2>
-            </div>
-            <p style={{ color: "#6b7280", fontSize: "14px", marginTop: "10px" }}>
-              Last updated: July 2026
-            </p>
-          </div>
+      <div style={{ background: "#F5FAFA", borderBottom: "1px solid #D6ECEC", padding: "148px 0 60px", textAlign: "center" }}>
+        <div className="container">
+          <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", color: "#1D4A47", marginBottom: "12px" }}>Legal</p>
+          <h1 style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(28px, 4vw, 48px)", fontWeight: 700, color: "#1D3A38", marginBottom: "16px" }}>
+            Terms &amp; Conditions
+          </h1>
+          <p style={{ fontSize: "15px", color: "#4A6060", maxWidth: "520px", margin: "0 auto" }}>
+            Last updated: July 2026
+          </p>
         </div>
       </div>
 
       {/* Content */}
-      <div className="pt-60 pb-100 lg-pt-40 lg-pb-60">
+      <div className="pt-80 pb-100 lg-pt-60 lg-pb-60">
         <div className="container">
           <div className="row justify-content-center">
             <div className="col-lg-9">
 
-              <p style={{ fontSize: "15px", color: "#6b7280", lineHeight: "1.8", marginBottom: "40px" }}>
+              <p style={{ fontSize: "15px", color: "#4A6060", lineHeight: "1.8", marginBottom: "40px" }}>
                 Please read these Terms and Conditions carefully before using the services
                 provided by GetClaims. These terms form a legally binding agreement between
                 you and GetClaims.
@@ -99,14 +95,14 @@ const TermsPage = () => {
               {sections.map((sec, i) => (
                 <div key={i} style={{ marginBottom: "36px" }}>
                   <h3 style={{
-                    fontSize: "17px", fontWeight: 700, color: "#1a1a2e",
+                    fontSize: "17px", fontWeight: 700, color: "#1D3A38",
                     marginBottom: "12px", paddingBottom: "8px",
-                    borderBottom: "2px solid #eff6ff",
+                    borderBottom: "2px solid #D6ECEC",
                   }}>
                     {sec.title}
                   </h3>
                   <p style={{
-                    fontSize: "14px", color: "#374151", lineHeight: "1.9",
+                    fontSize: "14px", color: "#4A6060", lineHeight: "1.9",
                     whiteSpace: "pre-line", margin: 0,
                   }}>
                     {sec.body}

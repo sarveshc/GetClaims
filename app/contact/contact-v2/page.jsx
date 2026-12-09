@@ -64,7 +64,7 @@ const ContactV2 = () => {
             <p style={{ fontSize: "11px", fontWeight: 700, letterSpacing: ".12em", textTransform: "uppercase", color: "#1D4A47", marginBottom: "12px" }}>Get in touch</p>
             <h1 style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(28px, 4vw, 48px)", fontWeight: 700, color: "#1D3A38", marginBottom: "16px" }}>Contact Us</h1>
             <p style={{ fontSize: "17px", color: "#4A6060", maxWidth: "520px", margin: "0 auto" }}>
-              Submit your claim details and documents below. Our experts will review your case and contact you within 24 hours — free of charge.
+              Submit your claim details and documents below. Our experts will review your case and reach out at the earliest — free of charge.
             </p>
           </div>
         </div>
