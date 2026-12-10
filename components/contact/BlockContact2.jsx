@@ -45,8 +45,6 @@ const BlockContact2 = () => {
       title: "Email Us",
       content: (
         <>
-          We reply within 24 hours
-          <br />
           <a href="mailto:support@getclaims.in" className="webaddress">
             support@getclaims.in
           </a>
@@ -77,8 +75,8 @@ const BlockContact2 = () => {
       {/* Trust badges */}
       <div
         style={{
-          background: "#eff6ff",
-          border: "1px solid #bfdbfe",
+          background: "#E0F2F2",
+          border: "1px solid #B8DFDF",
           borderRadius: "12px",
           padding: "18px 20px",
           marginTop: "8px",
@@ -89,7 +87,7 @@ const BlockContact2 = () => {
             margin: "0 0 12px",
             fontSize: "12px",
             fontWeight: 700,
-            color: "#1e40af",
+            color: "#1D4A47",
             textTransform: "uppercase",
             letterSpacing: "0.5px",
           }}
@@ -97,19 +95,23 @@ const BlockContact2 = () => {
           Why Choose GetClaims?
         </h3>
         {[
-          "✅ Free case review, no obligation",
-          "✅ No Win, No Fee — pay only on success",
-          "✅ Ombudsman & IRDAI Grievance Cell representation",
+          "Free case review, no obligation",
+          "No Win, No Fee — pay only on success",
+          "Ombudsman & IRDAI Grievance Cell representation",
         ].map((point, i) => (
           <p
             key={i}
             style={{
               margin: "0 0 6px",
               fontSize: "13px",
-              color: "#374151",
+              color: "#1D3A38",
               lineHeight: "1.5",
+              display: "flex",
+              alignItems: "flex-start",
+              gap: "8px",
             }}
           >
+            <span style={{ width: "16px", height: "16px", borderRadius: "50%", background: "#1D4A47", color: "#fff", display: "inline-flex", alignItems: "center", justifyContent: "center", fontSize: "10px", fontWeight: 700, flexShrink: 0, marginTop: "1px" }}>✓</span>
             {point}
           </p>
         ))}

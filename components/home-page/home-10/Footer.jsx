@@ -17,10 +17,7 @@ const Footer = () => {
     {
       title: "Help & Support",
       links: [
-        // { label: "FAQ", href: "/pages-menu/faq" },
-        //{ label: "Blog", href: "/blog/blog-v1" },
         { label: "Contact Us", href: "/contact" },
-        { label: "Support", href: "/contact" },
         { label: "Terms & Conditions", href: "/terms" },
       ],
       classes: "col-lg-3 col-sm-4 mb-30",
@@ -62,12 +59,12 @@ const Footer = () => {
         <p className="fs-17">
           2190 Lojiho Terrace, Mirpur, Equal Licensed in 50 states.
         </p> */}
-        <a href="mailto:januinc@company.com" className="email tran3s fs-17">
+        <a href="mailto:support@getclaims.in" className="email tran3s fs-17">
           support@getclaims.in
         </a>
         <br />
         <a href="tel:+918826582181" className="mobile tran3s fs-20 mt-20 mb-30">
-          +91  88265-82181
+          +91 88265-82181
         </a>
 
         <Social />

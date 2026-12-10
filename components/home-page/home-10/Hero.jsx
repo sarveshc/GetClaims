@@ -41,14 +41,14 @@ const Hero = () => {
             When insurance companies reject, delay, or underpay your claim, our experts step in as your dedicated advocate — fighting for the fair settlement you deserve.
           </p>
           <div style={{ display: "flex", gap: "14px", flexWrap: "wrap", marginBottom: "36px" }}>
-            <Link href="/contact/contact-v2" style={{
+            <Link href="/contact" style={{
               background: "#1D4A47", color: "#fff", padding: "13px 28px",
               borderRadius: "12px", fontSize: "15px", fontWeight: "600",
               textDecoration: "none", display: "inline-block",
             }}>
               Book a Free Consultation
             </Link>
-            <Link href="/pages-menu/about-us-v3" style={{
+            <Link href="/about" style={{
               background: "transparent", color: "#1D3A38", padding: "13px 28px",
               borderRadius: "12px", fontSize: "15px", fontWeight: "600",
               textDecoration: "none", border: "1.5px solid #D6ECEC", display: "inline-block",

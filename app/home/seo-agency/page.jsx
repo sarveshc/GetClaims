@@ -368,7 +368,7 @@ const SeoAgency = () => {
 
             <div className="bottom-footer">
               <p className="copyright text-center m0">
-                © 2026@getclaims.in
+                © 2026 GetClaims
               </p>
             </div>
           </div>

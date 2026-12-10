@@ -315,7 +315,7 @@ const AgencyModern = () => {
           }}>
             Book a free 20-minute consultation. Our experts review your case at no cost — and only charge a percentage of what we recover.
           </p>
-          <Link href="/contact/contact-v2" style={{
+          <Link href="/contact" style={{
             background: A.amber, color: "#fff",
             padding: "16px 40px", borderRadius: "12px",
             fontSize: "16px", fontWeight: "600", textDecoration: "none",
@@ -344,7 +344,7 @@ const AgencyModern = () => {
           <div className="inner-wrapper">
             <Footer />
             <div className="bottom-footer">
-              <p className="copyright text-center m0">© 2026@getclaims.in</p>
+              <p className="copyright text-center m0">© 2026 GetClaims</p>
             </div>
           </div>
         </div>
