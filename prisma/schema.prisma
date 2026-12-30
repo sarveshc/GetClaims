@@ -90,3 +90,35 @@ model Subscriber {
   @@index([email])
   @@index([expiresAt])
 }
+
+// ─────────────────────────────────────────────────────────
+// Testimonials / case studies — admin-managed, public once published
+// caseRef, sourceRef, internalNotes and consent fields are never public
+// ─────────────────────────────────────────────────────────
+model Testimonial {
+  id               String    @id @default(cuid())
+  title            String
+  clientLabel      String    @default("")
+  summary          String    @default("")
+  quote            String?
+  outcome          String    @default("")
+  tags             String[]  @default([])
+  status           String    @default("draft") // draft | published
+  displayOrder     Int       @default(0)
+
+  caseRef          String?
+  sourceRef        String?   @unique
+  internalNotes    String?
+  consentConfirmed Boolean   @default(false)
+  consentNote      String?
+  piiApproved      Boolean   @default(false)
+
+  createdBy        String
+  updatedBy        String
+  publishedBy      String?
+  publishedAt      DateTime?
+  createdAt        DateTime  @default(now())
+  updatedAt        DateTime  @updatedAt
+
+  @@index([status, displayOrder])
+}

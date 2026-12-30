@@ -1,6 +1,9 @@
 //import Insurance from "./home/insurance/page";
 import AgencyModern from "./home/agency-modern/page";
 
+// Picks up newly published case studies
+export const revalidate = 300;
+
 export const metadata = {
   metadataBase: new URL('https://getclaims.in'),
   title: "GetClaims — Resolve Your Insurance Claim",

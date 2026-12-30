@@ -5,6 +5,9 @@ import Services from "@/components/home-page/home-10/Services";
 import TestimonialLarge from "@/components/home-page/home-10/TestimonialLarge";
 import Footer from "@/components/home-page/home-10/Footer";
 import TimeLine from "@/components/common/TimeLine";
+import CaseStudies from "@/components/testimonials/CaseStudies";
+
+export const revalidate = 300;
 
 export const metadata = {
   title: "GetClaims | Insurance Claim Resolution Experts",
@@ -287,6 +290,9 @@ const AgencyModern = () => {
           </div>
         </div>
       </section>
+
+      {/* ── Published case studies (hidden until any exist) ── */}
+      <CaseStudies />
 
       {/* ── Testimonials ────────────────────────────────────────── */}
       <section style={{ padding: "80px 0" }}>
