@@ -13,6 +13,7 @@ frontend:
     build:
       commands:
         # Applies pending database migrations; a failure stops the deploy
+        - node scripts/baseline-migrations.js
         - npx prisma migrate deploy
         - npm run build
   artifacts:
