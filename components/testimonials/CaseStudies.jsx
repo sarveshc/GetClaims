@@ -1,14 +1,19 @@
-import { getPublishedTestimonials } from "@/lib/publishedTestimonials";
+"use client";
+import { useEffect, useState } from "react";
 import CaseStudyCard from "./CaseStudyCard";
 
-// Server component. Renders nothing until something is published.
-const CaseStudies = async () => {
-  let items = [];
-  try {
-    items = await getPublishedTestimonials();
-  } catch (err) {
-    console.error("Case studies unavailable:", err.message);
-  }
+// Loads in the browser: the cached home page on Amplify did not pick up newly
+// published records. Renders nothing until something is published.
+const CaseStudies = () => {
+  const [items, setItems] = useState([]);
+
+  useEffect(() => {
+    fetch("/api/testimonials")
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => setItems(data?.testimonials ?? []))
+      .catch(() => {});
+  }, []);
+
   if (!items.length) return null;
 
   return (

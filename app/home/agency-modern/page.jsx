@@ -7,8 +7,6 @@ import Footer from "@/components/home-page/home-10/Footer";
 import TimeLine from "@/components/common/TimeLine";
 import CaseStudies from "@/components/testimonials/CaseStudies";
 
-export const revalidate = 300;
-
 export const metadata = {
   title: "GetClaims | Insurance Claim Resolution Experts",
   description: "Expert insurance claim advocacy for rejected, delayed, and under-settled claims. 50+ claims resolved. No fee unless we win.",
