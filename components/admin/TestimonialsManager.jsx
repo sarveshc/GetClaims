@@ -19,7 +19,7 @@ const FIELDS = [
   ["caseRef", "Case reference (internal)"],
   ["sourceRef", "Source reference (internal)"],
   ["internalNotes", "Notes and missing data (internal)", 3],
-  ["consentNote", "Consent: who, how and when (internal)"],
+  ["consentNote", "Consent: who, how and when (internal, required to publish)"],
 ];
 
 const box = { background: "#fff", border: "1px solid #e5e7eb", borderRadius: "12px", padding: "20px" };
@@ -29,6 +29,9 @@ const button = (primary) => ({
   border: "1px solid " + (primary ? "#0d6efd" : "#d1d5db"),
   background: primary ? "#0d6efd" : "#fff", color: primary ? "#fff" : "#111827",
 });
+
+// Disabled buttons have to look disabled
+const dimmed = (style, disabled) => (disabled ? { ...style, opacity: 0.45, cursor: "not-allowed" } : style);
 
 const toForm = (t) =>
   Object.fromEntries(Object.keys(EMPTY).map((k) => [k, k === "tags" ? (t.tags || []).join(", ") : t[k] ?? EMPTY[k]]));
@@ -128,6 +131,13 @@ export default function TestimonialsManager() {
 
   return (
     <div style={{ display: "grid", gap: "20px" }}>
+      {/* Fixed, so the result shows wherever the page is scrolled */}
+      {message && (
+        <div role="status" style={{ position: "fixed", top: "24px", left: "50%", transform: "translateX(-50%)", zIndex: 1100, width: "max-content", maxWidth: "90vw", display: "flex", gap: "16px", alignItems: "center", fontSize: "13px", background: "#1a1a2e", color: "#fff", padding: "12px 18px", borderRadius: "10px", boxShadow: "0 8px 24px rgba(0,0,0,0.25)" }}>
+          {message}
+          <button aria-label="Dismiss" onClick={() => setMessage("")} style={{ background: "none", border: 0, color: "#fff", cursor: "pointer", fontSize: "16px" }}>×</button>
+        </div>
+      )}
       <div style={box}>
         <strong style={{ fontSize: "14px" }}>Bulk import (.json or .csv, 256 KB each)</strong>
         <p style={{ fontSize: "12px", color: "#6b7280", margin: "4px 0 12px" }}>
@@ -136,7 +146,7 @@ export default function TestimonialsManager() {
         <div style={{ display: "flex", gap: "16px", flexWrap: "wrap", alignItems: "center", fontSize: "12px" }}>
           <label>Files <input type="file" multiple accept=".json,.csv" onChange={pick} /></label>
           <label>Folder <input type="file" webkitdirectory="" onChange={pick} /></label>
-          <button style={button()} disabled={busy || !files.length} onClick={() => runImport(false)}>
+          <button style={dimmed(button(), busy || !files.length)} disabled={busy || !files.length} onClick={() => runImport(false)}>
             Preview {files.length || ""}
           </button>
           {importResult && !importResult.committed && importResult.preview.some((p) => !p.duplicate) && (
@@ -174,7 +184,6 @@ export default function TestimonialsManager() {
         </div>
 
         <div style={{ ...box, flex: "3 1 360px", minWidth: 0 }}>
-          {message && <p role="status" style={{ fontSize: "13px", background: "#fef3c7", padding: "8px 12px", borderRadius: "8px" }}>{message}</p>}
           {FIELDS.map(([key, label, rows]) => {
             const props = {
               style: input,
@@ -208,15 +217,18 @@ export default function TestimonialsManager() {
           )}
 
           <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginTop: "16px" }}>
-            <button style={button(true)} disabled={busy || !form.title.trim()} onClick={save}>Save</button>
+            <button style={dimmed(button(true), busy || !form.title.trim())} disabled={busy || !form.title.trim()} onClick={save}>Save</button>
             {selected && selected.status !== "published" && (
-              <button style={button()} disabled={busy || dirty || selected.blockers?.length > 0} title={dirty ? "Save first" : ""} onClick={() => act("publish")}>Publish</button>
+              <button style={dimmed(button(), busy || dirty || selected.blockers?.length > 0)} disabled={busy || dirty || selected.blockers?.length > 0} onClick={() => act("publish")}>Publish</button>
             )}
             {selected?.status === "published" && (
               <button style={button()} disabled={busy} onClick={() => act("unpublish")}>Unpublish</button>
             )}
             {selected && <button style={{ ...button(), color: "#b91c1c", marginLeft: "auto" }} disabled={busy} onClick={remove}>Delete</button>}
           </div>
+          {selected && selected.status !== "published" && dirty && (
+            <p style={{ fontSize: "12px", color: "#92400e", margin: "8px 0 0" }}>Save your changes before publishing.</p>
+          )}
         </div>
       </div>
     </div>
