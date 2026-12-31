@@ -12,6 +12,8 @@ frontend:
           echo "S3_BUCKET set: $(if [ -n "$S3_BUCKET" ]; then echo YES; else echo NO; fi)"
     build:
       commands:
+        # Applies pending database migrations; a failure stops the deploy
+        - npx prisma migrate deploy
         - npm run build
   artifacts:
     baseDirectory: .next
