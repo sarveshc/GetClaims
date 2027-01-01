@@ -2,7 +2,6 @@ import Link from "next/link";
 import Header from "@/components/home-page/home-10/Header";
 import Hero from "@/components/home-page/home-10/Hero";
 import Services from "@/components/home-page/home-10/Services";
-import TestimonialLarge from "@/components/home-page/home-10/TestimonialLarge";
 import Footer from "@/components/home-page/home-10/Footer";
 import TimeLine from "@/components/common/TimeLine";
 import CaseStudies from "@/components/testimonials/CaseStudies";
@@ -289,13 +288,8 @@ const AgencyModern = () => {
         </div>
       </section>
 
-      {/* ── Published case studies (hidden until any exist) ── */}
+      {/* ── Client stories: published cases and testimonial ─── */}
       <CaseStudies />
-
-      {/* ── Testimonials ────────────────────────────────────────── */}
-      <section style={{ padding: "80px 0" }}>
-        <TestimonialLarge />
-      </section>
 
       {/* ── CTA ─────────────────────────────────────────────────── */}
       <section style={{ background: A.navy, padding: "80px 0" }}>

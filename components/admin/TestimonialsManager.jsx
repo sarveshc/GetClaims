@@ -208,7 +208,7 @@ export default function TestimonialsManager() {
           ))}
 
           <p style={{ fontSize: "12px", fontWeight: 700, margin: "16px 0 8px" }}>Preview</p>
-          <CaseStudyCard item={{ ...form, tags: form.tags.split(",").map((t) => t.trim()).filter(Boolean) }} />
+          <CaseStudyCard defaultOpen item={{ ...form, tags: form.tags.split(",").map((t) => t.trim()).filter(Boolean) }} />
 
           {selected?.blockers?.length > 0 && selected.status !== "published" && (
             <ul style={{ fontSize: "12px", color: "#b91c1c", margin: "12px 0 0", paddingLeft: "18px" }}>
